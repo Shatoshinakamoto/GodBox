@@ -1,0 +1,30 @@
+{
+  "name": "godbox",
+  "version": "1.1.8",
+  "description": "Johnnykins GodBox Simple Isolation and Path Traversal Protection Express Server Hosting Module! With Merkle Tree Verification System! And Merkle Root Verification! Along With Runtime Memory And Code Protection!",
+  "main": "index.js",
+  "bin": {
+    "godbox": "./cli.js"
+  },
+  "scripts": {
+    "start": "node cli.js"
+  },
+  "repository": "https://github.com/john1234brown/godbox/tree/main",
+  "keywords": [
+    "XSS-Security",
+    "Express",
+    "Security",
+    "Merkle Tree File Verification",
+    "NodeJS Runtime Memory/Code Security",
+    "@babel/parser",
+    "recast"
+  ],
+  "author": "Johnathan Edward Brown",
+  "license": "GPL-3.0",
+  "dependencies": {
+    "@babel/parser": "^7.25.4",
+    "express": "^4.19.2",
+    "javascript-obfuscator": "^4.1.1",
+    "recast": "^0.23.9"
+  }
+}
